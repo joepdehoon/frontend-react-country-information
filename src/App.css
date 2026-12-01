@@ -1,0 +1,166 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #222;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 36px;
+    color: #172b4d;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #172b4d;
+    margin-top: 40px;
+}
+
+button {
+    background-color: #2457a6;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #173d78;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.country-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 15px;
+}
+
+.country-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.country-item img {
+    width: 75px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.country-item h3 {
+    margin: 0 0 8px;
+}
+
+.country-item p {
+    margin: 0;
+    font-size: 13px;
+    color: #555;
+}
+
+.africa {
+    color: blue;
+}
+
+.americas {
+    color: green;
+}
+
+.asia {
+    color: red;
+}
+
+.europe {
+    color: #d4a000;
+}
+
+.oceania {
+    color: purple;
+}
+
+.other {
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
+.search-section {
+    margin-top: 50px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.country-detail {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.country-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.country-heading img {
+    width: 90px;
+    border-radius: 5px;
+}
+
+.country-heading h2 {
+    margin: 0;
+}
+
+.country-detail p {
+    line-height: 1.7;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
